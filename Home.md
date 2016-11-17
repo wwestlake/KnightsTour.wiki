@@ -1,6 +1,6 @@
-# Things to Do
+# Knight's Tour Solver in F#
 
-1. Get basic brute force algorithm to work
-1. Build a Graph Builder for better solution
-1. Create a hamiltonian walk solver
+***
+
+## Running the Solver
 
